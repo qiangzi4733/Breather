@@ -1,6 +1,21 @@
+# SwiftPM / 构建产物
 .build/
 build/
-.swiftpm/
-*.xcodeproj/xcuserdata/
-.DS_Store
 dist/
+.swiftpm/
+
+# Xcode（用 open Package.swift 打开时生成）
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# 编辑器
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Claude Code 本地个人配置（共享的 .claude/settings.json 可以提交）
+.claude/settings.local.json
+CLAUDE.local.md
